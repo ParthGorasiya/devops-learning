@@ -1,1 +1,2 @@
 This is my first linux file
+Learning Git step by step
